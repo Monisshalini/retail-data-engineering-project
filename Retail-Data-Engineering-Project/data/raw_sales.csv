@@ -1,0 +1,6 @@
+order_id,order_date,customer,product,region,sales,cost
+1,2024-01-01,Alice,Laptop,East,800,600
+2,2024-01-02,Bob,Mouse,West,20,10
+3,2024-01-05,Charlie,Keyboard,South,50,30
+4,2024-02-01,Alice,Monitor,East,300,200
+5,2024-02-10,Bob,Laptop,West,900,650
